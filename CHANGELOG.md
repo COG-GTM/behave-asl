@@ -1,4 +1,11 @@
 # Changelog
+
+## 1.2.1
+
+### Fixed
+
+- Pinned `behave` to `<1.3`; behave 1.3 removed `behave.configuration.ConfigError` and the CLI failed to import
+
 ## 1.2.0
 
 - Added support for JSONata

@@ -27,7 +27,7 @@ setup(
     long_description_content_type='text/markdown',
     license="Apache License 2.0",
     install_requires=[
-        "behave>=1.0.25",
+        "behave>=1.2.6,<1.3",
         "diff_match_patch==20200713",
         "jsonpath_ng<2.0.0",
         "PyYAML>=5.4.1",
@@ -41,5 +41,5 @@ setup(
         ]
     },
     url=("https://github.com/vanguard-oss/behave-asl"),
-    version="1.2.0",
+    version="1.2.1",
 )
