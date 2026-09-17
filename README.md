@@ -42,7 +42,7 @@ Feature: States can transition
     And the execution is currently at the state "ThirdState"
     When the state machine executes
     Then the execution ended
-    And the execution was successful
+    And the execution succeeded
 
 ```
 
